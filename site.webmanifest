@@ -1,0 +1,27 @@
+{
+    "name": "UzoFin - AI-Powered Banking Solutions",
+    "short_name": "UzoFin",
+    "description": "AI-powered Banking & Payment Solutions for Modern Businesses",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#000000",
+    "theme_color": "#8C01FA",
+    "orientation": "portrait-primary",
+    "icons": [
+        {
+            "src": "/images/icon-192x192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "/images/icon-512x512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any maskable"
+        }
+    ],
+    "categories": ["finance", "business", "productivity"],
+    "lang": "en-US",
+    "dir": "ltr"
+}
